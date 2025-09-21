@@ -1,6 +1,6 @@
-# A2A AI Agent - Clean SOLID Architecture
+# A2A Multi-Agent System - Clean SOLID Architecture
 
-A TypeScript implementation of an AI-powered A2A (Agent2Agent) agent using Google Gemini, built with clean architecture and SOLID principles.
+A TypeScript implementation of multiple AI-powered A2A (Agent2Agent) agents using Google Gemini, demonstrating agent-to-agent communication and collaboration with clean architecture and SOLID principles.
 
 ## 🚀 Quick Start
 
@@ -20,14 +20,24 @@ A TypeScript implementation of an AI-powered A2A (Agent2Agent) agent using Googl
    ```
    Get your key from: https://aistudio.google.com/app/apikey
 
-3. **Start the server**:
+3. **Start both agents**:
    ```bash
+   # Terminal 1: AI Assistant Agent
    bun start
+   
+   # Terminal 2: Analyst Agent  
+   bun run analyst
    ```
 
-4. **Start interactive chat** (in another terminal):
+4. **Watch agents collaborate**:
    ```bash
-   bun run chat
+   # Terminal 3: Agent-to-Agent Demo
+   bun run a2a-demo
+   ```
+
+5. **Or chat with individual agents**:
+   ```bash
+   bun run chat  # Chat with AI Assistant
    ```
 
 ## 📁 Clean Architecture Structure

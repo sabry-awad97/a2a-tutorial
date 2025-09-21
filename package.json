@@ -7,9 +7,13 @@
   "private": true,
   "scripts": {
     "start": "bun run src/interfaces/server.ts",
+    "analyst": "bun run src/interfaces/analyst-server.ts",
     "chat": "bun run chat-cli.ts",
+    "a2a-demo": "bun run agent-to-agent-chat.ts",
     "dev": "bun --watch src/interfaces/server.ts",
+    "dev:analyst": "bun --watch src/interfaces/analyst-server.ts",
     "dev:chat": "bun --watch chat-cli.ts",
+    "dev:a2a": "bun --watch agent-to-agent-chat.ts",
     "build": "bun build src/interfaces/server.ts --outdir dist --target node",
     "clean": "rm -rf dist node_modules/.cache"
   },
