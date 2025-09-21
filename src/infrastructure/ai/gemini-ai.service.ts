@@ -18,7 +18,7 @@ import { environmentConfig } from '../config/environment-simple.js';
  * Includes comprehensive input/output validation for production safety
  */
 export class GeminiAIService implements IAIService {
-  private readonly model = google('gemini-1.5-flash');
+  private readonly model = google('gemini-2.5-flash');
   private readonly inputValidator: IValidator<AIServiceInput>;
   private readonly outputValidator: IValidator<AIServiceResponse>;
   private readonly config: Pick<AgentConfig, 'maxTokens' | 'temperature'>;
